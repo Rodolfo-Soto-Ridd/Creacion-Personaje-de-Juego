@@ -1,0 +1,34 @@
+{
+  "name": "character-system",
+  "version": "1.0.0",
+  "description": "Sistema de creación de personajes usando Factory, Builder y Prototype patterns",
+  "main": "character-system.js",
+  "scripts": {
+    "start": "node character-system.js",
+    "test": "jest",
+    "test:watch": "jest --watch",
+    "test:coverage": "jest --coverage"
+  },
+  "keywords": [
+    "design-patterns",
+    "factory",
+    "builder",
+    "prototype",
+    "game",
+    "characters"
+  ],
+  "author": "",
+  "license": "MIT",
+  "devDependencies": {
+    "jest": "^29.7.0"
+  },
+  "jest": {
+    "testEnvironment": "node",
+    "coveragePathIgnorePatterns": [
+      "/node_modules/"
+    ],
+    "testMatch": [
+      "**/*.test.js"
+    ]
+  }
+}
